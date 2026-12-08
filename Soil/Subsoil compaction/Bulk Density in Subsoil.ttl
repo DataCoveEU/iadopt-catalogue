@@ -21,7 +21,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "bulk density in subsoil" ;
     skos:altLabel "Bulk Density in Subsoil" ;
-    skos:definition "bulk density in subsoil in GM-PER-CentiM3" ;
+    skos:definition "bulk density in subsoil" ;
     skos:prefLabel "Bulk Density in Subsoil" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q681004> ;
