@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Mercury in soil" ;
     skos:altLabel "Mercury concentration" ;
-    skos:definition "Concentration Mercury in soil (mg per kg)" ;
+    skos:definition "Concentration Mercury in soil" ;
     skos:prefLabel "Mercury concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T182240-56#hasObjectOfInterest> ;
