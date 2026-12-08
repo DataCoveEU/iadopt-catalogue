@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Nickel in soil" ;
     skos:altLabel "Nickel concentration" ;
-    skos:definition "Concentration Nickel in soil (mg per kg)" ;
+    skos:definition "Concentration Nickel in soil" ;
     skos:prefLabel "Nickel concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T182631-97#hasObjectOfInterest> ;
