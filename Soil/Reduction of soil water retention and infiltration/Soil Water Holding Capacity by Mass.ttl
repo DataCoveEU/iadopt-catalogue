@@ -22,7 +22,7 @@
     dcterms:creator orcid:0000-0002-8011-7350 ;
     dcterms:identifier <https://w3id.org/iadopt/variable/RADm7L_O1yW6yU3yjZVFYKcPVjNwN2DPioOo0-b6xTipc> ;
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
-    rdfs:comment "Water retention: soil water holding capacity of the soil sample (% of water per total soil mass)" ;
+    rdfs:comment "Water retention: soil water holding capacity of the soil sample (Percent of water per total soil mass)" ;
     skos:altLabel "Soil Water Holding Capacity by Mass" ;
     skos:definition "Water retention: soil water holding capacity of the soil sample (% of water per total soil mass)" ;
     skos:prefLabel "Soil Water Holding Capacity by Mass" ;
