@@ -25,9 +25,9 @@
     dcterms:creator orcid:0000-0002-8011-7350 ;
     dcterms:identifier <https://w3id.org/iadopt/variable/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU> ;
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
-    rdfs:comment "soil ExtractablePhosphorus MilliGM-PER-KiloGM" ;
+    rdfs:comment "soil ExtractablePhosphorus " ;
     skos:altLabel "mass concentration of phosphorus state: extractable in soil" ;
-    skos:definition "soil ExtractablePhosphorus MilliGM-PER-KiloGM" ;
+    skos:definition "soil ExtractablePhosphorus " ;
     skos:prefLabel "Soil Extractable Phosphorus" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasConstraint [ a iop:Constraint ;
