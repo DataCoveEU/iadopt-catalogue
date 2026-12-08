@@ -10,7 +10,7 @@
 
 <https://w3id.org/iadopt/variable/RACL4zlrWFEaQGsuiqRZshaqoLm6Gwy0b8nPHye04e4Gg> a fdof:FAIRDigitalObject,
         iop:Variable ;
-    rdfs:label "Soil Acidity (pH)" ;
+    rdfs:label "Soil Acidity" ;
     dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
     dcterms:created "2026-12-07T18:47:05Z"^^xsd:dateTime ;
     dcterms:creator orcid:0000-0002-8011-7350 ;
@@ -18,8 +18,8 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "The measure of soil acidity expressed as pH." ;
     skos:altLabel "pH of soil in soil" ;
-    skos:definition "Soil acidity (pH)" ;
-    skos:prefLabel "Soil Acidity (pH)" ;
+    skos:definition "Soil acidity" ;
+    skos:prefLabel "Soil Acidity" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasMatrix <https://www.wikidata.org/entity/Q36133> ;
     iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q36133> ;
