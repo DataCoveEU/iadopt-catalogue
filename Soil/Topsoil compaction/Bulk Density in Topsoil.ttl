@@ -19,9 +19,9 @@
     dcterms:creator orcid:0000-0002-8011-7350 ;
     dcterms:identifier <https://w3id.org/iadopt/variable/RAM6RTfMT6yYU182tbUAjCJMyG3lzDo96Y3jB2lLt9fg4> ;
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
-    rdfs:comment "bulk density in topsoil in GM-PER-CentiM3" ;
+    rdfs:comment "bulk density in topsoil" ;
     skos:altLabel "Bulk Density in Topsoil" ;
-    skos:definition "bulk density in topsoil in GM-PER-CentiM3" ;
+    skos:definition "bulk density in topsoil" ;
     skos:prefLabel "Bulk Density in Topsoil" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://www.wikidata.org/wiki/Q12474563> ;
