@@ -1,0 +1,44 @@
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix orcid: <https://orcid.org/> .
+
+
+<https://w3id.org/iadopt/variable/20261208T180417-01>
+    a fdof:FAIRDigitalObject ,
+      iop:Variable ;
+    dct:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    rdfs:label "Soil Water Holding Capacity by Volume" ;
+    skos:prefLabel "Soil Water Holding Capacity by Volume" ;
+    skos:altLabel "volume fraction of water in soil" ;
+    skos:definition "Soil Water Holding Capacity by volume" ;
+    rdfs:comment "The amount of water a soil can hold, measured as a volume fraction." ;
+    dct:identifier <https://w3id.org/iadopt/variable/20261208T180417-01> ;
+    dct:created "2026-12-08T18:04:17Z"^^xsd:dateTime ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T180417-01#hasObjectOfInterest> ;
+    iop:hasProperty <https://www.wikidata.org/entity/Q909482> ;
+    dct:creator orcid:0000-0002-8011-7350 ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 .
+
+<https://www.wikidata.org/entity/Q909482>
+    a iop:Property ;
+    rdfs:label "volume fraction" .
+<https://www.wikidata.org/entity/Q283>
+    a iop:Entity ;
+    rdfs:label "water" .
+<https://www.wikidata.org/entity/Q36133>
+    a iop:Entity ;
+    rdfs:label "soil" .
+<https://w3id.org/iadopt/variable/20261208T180417-01#hasObjectOfInterest>
+    a iop:Entity ,
+      iop:AsymmetricSystem ;
+    rdfs:label "water soil" ;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q283> ;
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133> .
