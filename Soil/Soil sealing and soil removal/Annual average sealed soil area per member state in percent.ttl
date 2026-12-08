@@ -25,7 +25,7 @@
 
 <https://w3id.org/iadopt/variable/RAqXmeUgzIax08QIQOfAAiILup4vUOEZE-BHwnCN-xMU8> a fdof:FAIRDigitalObject,
         iop:Variable ;
-    rdfs:label "Annual average sealed soil area per member state (%)" ;
+    rdfs:label "Annual average sealed soil area per member state (Percent)" ;
     dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
     dcterms:created "2026-12-08T18:49:53Z"^^xsd:dateTime ;
     dcterms:creator orcid:0000-0002-8011-7350 ;
@@ -34,7 +34,7 @@
     rdfs:comment "The average amount of soil area sealed per year, expressed as a percentage of the member state." ;
     skos:altLabel "normalization: per year arithmetic mean area fraction of sealed soil area in total soil area in member state" ;
     skos:definition "Average amount of soil area that has been sealed per year by percent of member state" ;
-    skos:prefLabel "Annual average sealed soil area per member state (%)" ;
+    skos:prefLabel "Annual average sealed soil area per member state (Percent)" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasConstraint [ a iop:Constraint ;
             rdfs:label "normalization: per year" ;
