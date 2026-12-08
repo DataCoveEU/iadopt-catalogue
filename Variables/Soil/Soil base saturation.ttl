@@ -33,8 +33,8 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "soil base saturation in percent" ;
     skos:altLabel "unit: percent area fraction of exchangeable base cations in total cation exchange capacity in soil" ;
-    skos:definition "soil base saturation in percent" ;
-    skos:prefLabel "Soil base saturation (%)" ;
+    skos:definition "soil base saturation" ;
+    skos:prefLabel "Soil base saturation" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasConstraint [ a iop:Constraint ;
             rdfs:label "unit: percent" ;
