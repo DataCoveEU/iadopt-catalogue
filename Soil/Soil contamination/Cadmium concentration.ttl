@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Cadmium in soil " ;
     skos:altLabel "Cadmium concentration" ;
-    skos:definition "Concentration Cadmium in soil (mg per kg)" ;
+    skos:definition "Concentration Cadmium in soil" ;
     skos:prefLabel "Cadmium concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T181552-74#hasObjectOfInterest> ;
