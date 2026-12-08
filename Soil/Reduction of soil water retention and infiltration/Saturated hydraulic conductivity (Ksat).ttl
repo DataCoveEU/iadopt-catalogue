@@ -16,9 +16,9 @@
     dcterms:creator orcid:0000-0002-8011-7350 ;
     dcterms:identifier <https://w3id.org/iadopt/variable/RA2T-zstAIpWH5BwsbA4zluzWrfjE6tsSy--jtJAZQ5Mg> ;
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
-    rdfs:comment "The saturated hydraulic conductivity of soil measured in centimeters per day." ;
+    rdfs:comment "The saturated hydraulic conductivity of soil." ;
     skos:altLabel "normalization: per day hydraulic conductivity of water in soil state: saturated" ;
-    skos:definition "saturated hydraulic conductivity of soil – Ksat (cm per day)" ;
+    skos:definition "saturated hydraulic conductivity of soil – Ksat " ;
     skos:prefLabel "Saturated hydraulic conductivity (Ksat)" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasConstraint [ a iop:Constraint ;
