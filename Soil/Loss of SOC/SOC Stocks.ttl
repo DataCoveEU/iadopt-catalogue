@@ -27,7 +27,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "soil organic carbon (SOC) stocks" ;
     skos:altLabel "Soil organic carbon stocks" ;
-    skos:definition "soil organic carbon (SOC) stocks (tC ha-1)" ;
+    skos:definition "soil organic carbon (SOC) stocks" ;
     skos:prefLabel "Soil organic carbon stocks" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T184934-79#hasObjectOfInterest> ;
