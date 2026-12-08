@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Zinc in soil" ;
     skos:altLabel "Zinc concentration" ;
-    skos:definition "Concentration Zinc in soil (mg per kg)" ;
+    skos:definition "Concentration Zinc in soil" ;
     skos:prefLabel "Zinc concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T183059-86#hasObjectOfInterest> ;
