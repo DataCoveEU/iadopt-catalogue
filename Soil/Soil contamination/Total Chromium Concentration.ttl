@@ -27,7 +27,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Chromium (total) in soil " ;
     skos:altLabel "Total Chromium Concentration" ;
-    skos:definition "Concentration Chromium (total) in soil (mg per kg)" ;
+    skos:definition "Concentration Chromium (total) in soil" ;
     skos:prefLabel "Total Chromium Concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasConstraint [ a iop:Constraint ;
