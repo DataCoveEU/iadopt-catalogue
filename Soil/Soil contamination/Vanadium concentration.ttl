@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Vanadium in soil" ;
     skos:altLabel "Vanadium concentration" ;
-    skos:definition "Concentration Vanadium in soil (mg per kg)" ;
+    skos:definition "Concentration Vanadium in soil" ;
     skos:prefLabel "Vanadium concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T182928-95#hasObjectOfInterest> ;
