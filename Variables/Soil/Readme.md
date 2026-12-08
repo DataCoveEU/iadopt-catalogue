@@ -1,1 +1,0 @@
-## SML Soil Descriptors
