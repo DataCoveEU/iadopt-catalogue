@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Water retention: soil water holding capacity of the soil sample (Percent of water per total soil mass)" ;
     skos:altLabel "Soil Water Holding Capacity by Mass" ;
-    skos:definition "Water retention: soil water holding capacity of the soil sample (% of water per total soil mass)" ;
+    skos:definition "Water retention: soil water holding capacity of the soil sample (Percent of water per total soil mass)" ;
     skos:prefLabel "Soil Water Holding Capacity by Mass" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasConstraint [ a iop:Constraint ;
