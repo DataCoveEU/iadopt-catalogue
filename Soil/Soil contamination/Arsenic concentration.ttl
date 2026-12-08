@@ -25,7 +25,7 @@
     rdfs:comment """Concentration arsenic in soil 
 """ ;
     skos:altLabel "Arsenic concentration" ;
-    skos:definition "Concentration arsenic in soil (mg per kg)" ;
+    skos:definition "Concentration arsenic in soil" ;
     skos:prefLabel "Arsenic concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T181057-15#hasObjectOfInterest> ;
