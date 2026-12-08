@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Thallium in soil" ;
     skos:altLabel "Thallium concentration" ;
-    skos:definition "Concentration Thallium in soil (mg per kg)" ;
+    skos:definition "Concentration Thallium in soil" ;
     skos:prefLabel "Thallium concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T182803-93#hasObjectOfInterest> ;
