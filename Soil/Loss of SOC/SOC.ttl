@@ -25,9 +25,9 @@
     dct:creator orcid:0000-0002-8011-7350;
     dct:identifier <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k>;
     pav:createdWith "LLM-assisted I-ADOPT variable generation";
-    rdfs:comment "soil organic carbon (SOCContent GM-PER-KiloGM)";
+    rdfs:comment "soil organic carbon (SOCContent";
     skos:altLabel "Soil Organic Carbon";
-    skos:definition "soil organic carbon (SOCContent GM-PER-KiloGM)";
+    skos:definition "soil organic carbon (SOCContent)";
     skos:prefLabel "Soil Organic Carbon";
     prov:wasAttributedTo orcid:0000-0002-8011-7350;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T161525-92#hasObjectOfInterest>;
