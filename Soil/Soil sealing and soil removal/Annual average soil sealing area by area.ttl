@@ -18,7 +18,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Average amount of soil area that has been sealed per year by area" ;
     skos:altLabel "Annual average soil sealing area by area" ;
-    skos:definition "average amount of Soil area that has been Sealed per year in Km2" ;
+    skos:definition "average amount of Soil area that has been Sealed per year" ;
     skos:prefLabel "Annual average soil sealing area by area" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasConstraint [ a iop:Constraint ;
