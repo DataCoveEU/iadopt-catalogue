@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Antimony in soil" ;
     skos:altLabel "Antimony concentration" ;
-    skos:definition "Concentration Antimony in soil (mg per kg)" ;
+    skos:definition "Concentration Antimony in soil" ;
     skos:prefLabel "Antimony concentration" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T181341-53#hasObjectOfInterest> ;
