@@ -25,7 +25,7 @@
 
 <https://w3id.org/iadopt/variable/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44> a fdof:FAIRDigitalObject,
         iop:Variable ;
-    rdfs:label "Soil base saturation (%)" ;
+    rdfs:label "Soil base saturation" ;
     dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
     dcterms:created "2026-12-07T16:00:24Z"^^xsd:dateTime ;
     dcterms:creator orcid:0000-0002-8011-7350 ;
