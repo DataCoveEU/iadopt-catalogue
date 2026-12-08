@@ -29,7 +29,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation";
     rdfs:comment "soil air capacity (Percent)";
     skos:altLabel "Air capacity";
-    skos:definition "soil air capacity (%)";
+    skos:definition "soil air capacity";
     skos:prefLabel "Air capacity";
     prov:wasAttributedTo orcid:0000-0002-8011-7350;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T173314-56#hasObjectOfInterest>;
