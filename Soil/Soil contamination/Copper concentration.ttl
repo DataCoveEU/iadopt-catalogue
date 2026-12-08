@@ -24,7 +24,7 @@
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "Concentration Copper in soil " ;
     skos:altLabel "Copper concentration " ;
-    skos:definition "Concentration Copper in soil (mg per kg)" ;
+    skos:definition "Concentration Copper in soil" ;
     skos:prefLabel "Copper concentration " ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T182107-20#hasObjectOfInterest> ;
